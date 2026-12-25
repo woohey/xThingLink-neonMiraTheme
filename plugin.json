@@ -1,0 +1,34 @@
+{
+  "name": "xthinglink-neon",
+  "version": "1.0.0",
+  "description": "xThingLink-neon — a neon cyberpunk theme for Mira (dark family, liquid background, beam running light, grid conversation backdrop). Theme only: no pages, functions, permissions or network.",
+  "homepage": "https://github.com/woohey/xThingLink-neonMiraTheme",
+  "repository": "https://github.com/woohey/xThingLink-neonMiraTheme",
+  "author": {
+    "name": "woohey"
+  },
+  "keywords": [
+    "mira-theme",
+    "theme",
+    "dark",
+    "neon",
+    "cyberpunk",
+    "xthinglink"
+  ],
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "xThingLink-neon",
+      "displayNameZh": "xThingLink-neon 霓虹主题",
+      "descriptionZh": "xThingLink-neon 霓虹赛博主题：深空底色、洋红与青色霓虹、液态动效背景与光束动效。纯主题，不含页面、函数、权限或网络请求。",
+      "icon": "pro.mira/assets/icon.png",
+      "cover": "pro.mira/assets/cover.png",
+      "category": "appearance",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/xthinglink-neon.json"
+        ]
+      }
+    }
+  }
+}

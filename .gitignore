@@ -1,0 +1,4 @@
+# packed copies made by `mirasim-publish plugin pack` are not part of the package
+dist-plugin/
+node_modules/
+.DS_Store
